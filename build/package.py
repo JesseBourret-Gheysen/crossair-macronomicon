@@ -90,6 +90,9 @@ def mac(folder, arch, label):
     with source(folder, f"darwin-{arch}") as src, zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED, compresslevel=6) as out:
         for item in src.infolist():
             name = item.filename
+            if name in ("LICENSE", "LICENSES.chromium.html"):
+                out.writestr(name, src.read(item))
+                continue
             if not name.startswith(base) or name.endswith("Resources/default_app.asar"):
                 continue
             data = src.read(item)

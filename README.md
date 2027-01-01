@@ -5,12 +5,15 @@ they work on any computer without this app or iCUE. You only need the app to cha
 
 ## Start it
 
+Download it from the [releases page](https://github.com/JesseBourret-Gheysen/crossair-macronomicon/releases/latest).
+**The Linux and Mac versions are untested:** they have been built but never run.
+
 | Computer | File | How |
 |---|---|---|
 | Windows | `CrossairMacronomicon-Windows.zip` | Unzip, open `Crossair Macronomicon.exe`. Windows may warn about an unknown publisher: More info, Run anyway. |
-| Linux (x64) | `CrossairMacronomicon-Linux.tar.gz` | Unpack, run `./start.sh`. The first time, Linux needs the USB permission below. |
-| Mac (M1 or newer) | `CrossairMacronomicon-Mac-AppleSilicon.zip` | See the Mac step below. |
-| Mac (Intel) | `CrossairMacronomicon-Mac-Intel.zip` | See the Mac step below. |
+| Linux (x64), untested | `CrossairMacronomicon-Linux.tar.gz` | Unpack, run `./start.sh`. The first time, Linux needs the USB permission below. |
+| Mac (M1 or newer), untested | `CrossairMacronomicon-Mac-AppleSilicon.zip` | See the Mac step below. |
+| Mac (Intel), untested | `CrossairMacronomicon-Mac-Intel.zip` | See the Mac step below. |
 | Any, with Chrome or Edge | `CrossairMacronomicon.html` | Open the file in the browser. Nothing to install. |
 
 **Mac:** the app isn't signed by a registered developer. After unzipping, run this once in Terminal, in the folder with the app:
