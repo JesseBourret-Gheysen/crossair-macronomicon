@@ -1,0 +1,21 @@
+{
+  "name": "crossair-macronomicon",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Pixel-art macro programmer for the Corsair Scimitar RGB Elite",
+  "main": "electron/main.cjs",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build/bundle.mjs",
+    "start": "node build/bundle.mjs && electron .",
+    "package": "node build/bundle.mjs && python build/package.py electron-zips"
+  },
+  "devDependencies": {
+    "@fontsource/pixelify-sans": "^6.0.1",
+    "@fontsource/vt323": "^6.0.2",
+    "electron": "^45.8.3",
+    "esbuild": "^0.28.2",
+    "resedit": "^3.1.1"
+  }
+}

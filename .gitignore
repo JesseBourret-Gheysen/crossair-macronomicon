@@ -1,0 +1,7 @@
+node_modules/
+dist/
+release/
+art-loose/
+macronomicon-data/
+macro-forge-data/
+__pycache__/

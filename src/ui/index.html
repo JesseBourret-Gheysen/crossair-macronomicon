@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:">
+<title>Crossair Macronomicon</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+  <h1 class="sign">Crossair Macronomicon</h1>
+  <div id="status" class="row grow"></div>
+  <div id="file-actions" class="row"></div>
+</header>
+<main>
+  <section class="wood" aria-labelledby="library-title">
+    <div class="row head"><h2 id="library-title" class="plate">Macro library</h2><span id="count"></span></div>
+    <div id="slots" class="well"></div>
+    <div id="detail" class="well text"></div>
+  </section>
+  <div class="column">
+    <section class="wood" aria-labelledby="loadout-title">
+      <div class="row head"><h2 id="loadout-title" class="plate">Side buttons</h2><div id="loadout-pick" class="row"></div></div>
+      <div id="buttons" class="well"></div>
+    </section>
+    <section class="wood" aria-labelledby="mouse-title">
+      <div class="row head"><h2 id="mouse-title" class="plate">On the mouse</h2><span>Which loadout goes in each onboard profile</span></div>
+      <div class="well text">
+        <div id="profiles" class="row"></div>
+        <canvas id="fullness" class="bar" role="img"></canvas>
+        <p id="fullness-text"></p>
+        <div id="mouse-actions" class="row wrap"></div>
+      </div>
+    </section>
+  </div>
+</main>
+<script>/*JS*/</script>
+</body>
+</html>
